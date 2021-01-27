@@ -1,3 +1,5 @@
+# Welcome to the Wiki page of extension-create
+
 ## Motivation
 
 After I started writing [The Browser Extension Book](https://github.com/cezaraugusto/browser-extensions-book), I realized how much information I needed to explain that missed the point. Having to educate the audience about cross-browser compatibility, or the tooling needed to make it work, makes web extension development seem boring, complex and discourages further studies. 
