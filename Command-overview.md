@@ -20,23 +20,23 @@ Runs the extension on a browser with support for auto-reload. Files declared in 
 
 ## `build` 🛠
 
-Prepares the code with production defaults for the `publish` step. _(in progress)_
+Prepares the code with production defaults for the `publish` step. _(In progress)_.
 
 ## `test` 🔖
 
-Unit test extensions using Jest. Includes 
+Unit test extensions using Jest. Includes useful mocks and polyfills for cross-browser extensions.
 
 ## `lint` 🔖
 
-Lints the extension looking for errors and cross-browser incompatibilities
+Lints the extension looking for errors and cross-browser incompatibilities (no changes style).
 
 ## `format` 🔖
 
-Formats the extension code to match a given code standard
+Formats the extension code to match a given code standard (only style changes).
 
 ## `eject` 🔖
 
-Detaches the current extension project as a standalone project. (similar to `create-react-app` eject option)
+Detaches the current extension project as a standalone project. Similar to `create-react-app` eject option.
 
 ## `publish` 🔖
 
