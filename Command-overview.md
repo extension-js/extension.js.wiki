@@ -20,7 +20,7 @@ Runs the extension on a browser with support for auto-reload. Files declared in 
 
 ## `build` 🛠
 
-Prepares the code with production defaults for the `publish` step. _(In progress)_.
+Prepares the code with production defaults for the `publish` step. _(In progress)_. Includes common loaders used by webpack to support the multiple modern development options.
 
 ## `test` 🔖
 
@@ -28,7 +28,7 @@ Unit test extensions using Jest. Includes useful mocks and polyfills for cross-b
 
 ## `lint` 🔖
 
-Lints the extension looking for errors and cross-browser incompatibilities (no changes style).
+Lints the extension looking for errors and cross-browser incompatibilities (no style changes).
 
 ## `format` 🔖
 
